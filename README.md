@@ -4,7 +4,7 @@ A modern and responsive QR Code Generator built using HTML, CSS, and JavaScript.
 
 ## 📸 Screenshot
 
-![QR Code Generator](./screenshot/QR-Code-Generator.png)
+![QR Code Generator](./screenshot/QR_Code_Generator.png)
 
 ---
 
